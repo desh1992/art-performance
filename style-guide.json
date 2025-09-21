@@ -1,0 +1,102 @@
+{
+    "project": "Kai Portraits Photography Website",
+    "designSystem": {
+        "colors": {
+            "primary": {
+                "sage": {
+                    "DEFAULT": "#637661",
+                    "light": "#8B9B8B",
+                    "dark": "#4A574A",
+                    "darker": "#2C372C"
+                }
+            },
+            "neutral": {
+                "cream": "#F9F7F4",
+                "sand": "#C4B5A2",
+                "charcoal": "#1A1A1A",
+                "off-white": "#F5F5F5"
+            },
+            "accent": {
+                "brown": {
+                    "DEFAULT": "#8B6F47",
+                    "dark": "#725A39",
+                    "light": "#A68558"
+                }
+            }
+        },
+        "typography": {
+            "display": {
+                "font": "Cormorant (serif)",
+                "usage": "Headings, titles, brand name",
+                "sizes": [
+                    "text-2xl",
+                    "text-3xl",
+                    "text-4xl",
+                    "text-5xl",
+                    "text-6xl"
+                ]
+            },
+            "body": {
+                "font": "DM Sans (sans-serif)",
+                "usage": "Body text, navigation, buttons",
+                "sizes": [
+                    "text-sm",
+                    "text-base",
+                    "text-lg",
+                    "text-xl"
+                ]
+            }
+        },
+        "spacing": {
+            "sections": "py-16",
+            "containers": "px-6",
+            "elements": "space-y-6, space-y-8, space-y-12"
+        },
+        "borderRadius": {
+            "small": "rounded",
+            "medium": "rounded-xl (1rem)",
+            "large": "rounded-2xl (2rem)"
+        },
+        "shadows": {
+            "soft": "shadow-sm",
+            "medium": "shadow-lg"
+        }
+    },
+    "layout": {
+        "structure": "Two-column layouts with md:grid-cols-2",
+        "hero": "Split layout with text left, image right",
+        "sections": "Alternating background colors (cream, sand, sage-darker)",
+        "containers": "max-w-7xl mx-auto"
+    },
+    "components": {
+        "buttons": {
+            "primary": "bg-sage text-white hover:bg-sage-dark",
+            "secondary": "bg-brown text-white hover:bg-brown-dark",
+            "outline": "border-2 border-sage text-sage hover:bg-sage hover:text-white"
+        },
+        "forms": {
+            "style": "Minimalist with bottom borders only",
+            "background": "bg-white/95 with backdrop-blur-sm",
+            "inputs": "border-b border-charcoal/30 focus:border-sage",
+            "labels": "text-charcoal/80 text-sm font-medium"
+        },
+        "cards": {
+            "background": "bg-white",
+            "padding": "p-8",
+            "borderRadius": "rounded-2xl",
+            "shadow": "shadow-sm"
+        }
+    },
+    "accessibility": {
+        "contrast": "High contrast ratios (4.5:1 minimum)",
+        "textSizes": "Minimum text-lg for body text",
+        "focusStates": "Visible focus rings on interactive elements",
+        "colorUsage": "Not relying solely on color for information"
+    },
+    "responsive": {
+        "breakpoints": "Mobile-first with md: breakpoint",
+        "grid": "grid-cols-1 md:grid-cols-2",
+        "text": "Responsive text sizing with md: variants",
+        "spacing": "Responsive padding and margins"
+    }
+}
